@@ -1,2 +1,0 @@
-# Projet-LSQL
-Travaux pratiques  
