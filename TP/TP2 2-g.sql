@@ -1,0 +1,2 @@
+INSERT INTO nobel(Year,Category, LaureateType, FullName, BirthDate,BirthCity,BirthCountry,Sex)
+VALUES(2026, "Literature", "individual", "HASINIAINA Nomena", "2006-01-16", "Majunga", "Madagascar", "Male");
